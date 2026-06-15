@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GitHub Developer Explorer</title>
+
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;500;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <div class="container">
+
+        <header class="header">
+            <h1>GitHub Developer Explorer</h1>
+            <p>Search GitHub users and explore repositories</p>
+        </header>
+
+        <section class="search-section card">
+            <div class="search-box">
+                <input
+                    type="text"
+                    id="usernameInput"
+                    class="input"
+                    placeholder="Enter GitHub username..."
+                >
+                <button id="searchBtn" class="btn-primary">
+                    Search
+                </button>
+            </div>
+        </section>
+
+        <div id="loader" class="loader hidden"></div>
+
+        <div id="errorBox" class="error-box hidden"></div>
+
+        <section id="profileSection"></section>
+
+        <section id="controlsSection" class="controls hidden">
+
+            <select id="sortRepos" class="input">
+                <option value="stars">Sort by Stars</option>
+                <option value="forks">Sort by Forks</option>
+                <option value="updated">Sort by Updated</option>
+            </select>
+
+            <select id="languageFilter" class="input">
+                <option value="all">All Languages</option>
+            </select>
+
+        </section>
+
+        <section id="statsSection"></section>
+
+        <section id="repoSection" class="repo-grid"></section>
+
+    </div>
+
+    <script src="js/app.js"></script>
+
+</body>
+</html>
